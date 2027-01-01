@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Last Fortress</string>
+    <string name="game_subtitle">Gold &amp; Diamond Edition</string>
+    <string name="lobby_play">VÀO TRẬN</string>
+    <string name="lobby_continue">TIẾP TỤC</string>
+    <string name="lobby_endless">VÔ TẬN</string>
+    <string name="lobby_gacha">GACHA</string>
+    <string name="lobby_shop">CỬA HÀNG</string>
+    <string name="lobby_heroes">ANH HÙNG</string>
+    <string name="lobby_giftcode">GIFTCODE</string>
+    <string name="lobby_leaderboard">BXH</string>
+    <string name="lobby_settings">CÀI ĐẶT</string>
+    <string name="mode_local_badge">Chế độ Local</string>
+    <string name="cd_close">Đóng</string>
+    <string name="cd_pause">Tạm dừng</string>
+    <string name="cd_resume">Tiếp tục</string>
+    <string name="cd_speed">Tốc độ trận đấu</string>
+    <string name="cd_shovel">Xóa ô</string>
+    <string name="cd_settings">Cài đặt</string>
+    <string name="cd_hero_icon">Ảnh đại diện anh hùng</string>
+    <string name="cd_plant_icon">Ảnh cây phòng thủ</string>
+    <string name="cd_lobby_banner">Ảnh nền pháo đài</string>
+    <string name="cd_start_wave">Gọi đợt zombie</string>
+    <string name="cd_upgrade">Nâng cấp</string>
+    <string name="cd_sell">Bán hoàn xu</string>
+    <string name="cd_mute">Bật tắt âm thanh</string>
+</resources>
